@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Models & caches
+*.onnx
+*.pt
+*.pth
+*.bin
+models/
+.cache/
+huggingface/
+
+# Generated outputs & media
+outputs/alerts/*.jpg
+outputs/alerts/*.png
+outputs/alerts/*.csv
+outputs/*.mp4
+outputs/*.gif
+data/sample_videos/*.mp4
+data/sample_videos/*.avi
+data/sample_videos/*.mov
+data/sample_videos/*.mkv
+data/augmented_samples/*.jpg
+data/augmented_samples/*.png
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

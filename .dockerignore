@@ -1,0 +1,13 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+data/sample_videos/*.mp4
+data/augmented_samples/*
+!data/augmented_samples/.gitkeep
+outputs/alerts/*.jpg
+outputs/*.mp4
+models/*.onnx

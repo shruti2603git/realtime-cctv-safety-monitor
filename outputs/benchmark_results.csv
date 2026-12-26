@@ -1,0 +1,4 @@
+config,backend,img_size,avg_latency_ms,p50_latency_ms,p95_latency_ms,fps,model_size_mb,avg_detections
+PyTorch_640,pytorch,640x640,700.24,695.15,743.17,1.43,76.96,15.0
+ONNX_640,onnx,640x640,335.11,314.29,445.81,2.98,77.31,15.0
+ONNX_320,onnx,320x320,138.9,129.89,182.95,7.2,77.25,3.0
